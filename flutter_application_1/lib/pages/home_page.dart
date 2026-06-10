@@ -134,7 +134,7 @@ class _HomePageState extends State<HomePage> {
                                     .start,
                             children: [
                               Text(
-                                "AutoLux",
+                                "AmbatuCars",
                                 style:
                                     TextStyle(
                                   color: Colors
